@@ -1,0 +1,2 @@
+Welcome to the Program10 wiki!
+In this program the code takes information from police record files (when a crime was called in, what the offense of the crime was, and the zipcode area in which it occurred.
